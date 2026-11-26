@@ -83,7 +83,7 @@ const SCORES = [
       {
         at: "0:30",
         groups: "C",
-        play: "demo/C07-S03-LifeLine",
+        play: "demo/c08-unkownwaters.wav",
         spread: 1.04,
         glide: 30,
       },
