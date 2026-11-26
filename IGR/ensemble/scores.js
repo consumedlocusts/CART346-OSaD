@@ -50,6 +50,7 @@ const SOUND_DIR = "../assets/";
 // The sound buttons of Free mode, in button order
 const LOOP_SOUNDS = [
   "demo/ZOOM0027_Tr1.WAV",
+  "demo/c08-unkownwaters.wav",
   "demo/C07-S03-LifeLine",
   "demo/C07-S05-RoboticDance_Fav",
   "demo/ZOOM0028_Tr1.WAV",
